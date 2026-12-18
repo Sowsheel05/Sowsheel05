@@ -1,8 +1,9 @@
+
 <div align="center">
 
 # Hi there, I'm Sowsheel Patnana 👋
 
-### 🚀 Software Developer | Computer Research Analyst | Technology Enthusiast
+### 🚀 Software Developer | Innovation Manager | Technology Enthusiast
 
 Building smarter software solutions through technology research, quality assurance, and AI-driven innovation.
 
@@ -27,14 +28,15 @@ Building smarter software solutions through technology research, quality assuran
 
 ## 💫 About Me
 
-- 🔭 **Currently Working On:** Custom Web Applications, ERP Solutions, HRMS, CRM Systems, and Enterprise Software.
+- 💼 **Currently Working As:** Innovation Manager.
+- 🔭 **Working On:** Custom Web Applications, ERP Solutions, HRMS, CRM Systems, and Enterprise Software.
 - 🧪 **Software Testing:** Functional Testing, Application Validation, Security Testing, and Quality Assurance.
 - 🤖 **AI & Innovation:** Exploring AI integration, intelligent workflows, and AI-powered business solutions.
 - 🔍 **Technology Research:** Evaluating emerging technologies, frameworks, and tools to improve development efficiency.
 - 🔐 **Cybersecurity:** Exploring application security, vulnerability identification, and security best practices.
 - 🎬 **Creative Skills:** Video Editing, Visual Content Creation, and Digital Branding.
-- 👯 **Looking to Collaborate On:** Full-Stack Development, AI-Powered Applications, Automation, and Innovative Software Projects.
-- 💬 **Ask Me About:** Web Development, Software Testing, Technology Scouting, AI Integration, and Technical Problem-Solving.
+- 👯 **Collaboration Interests:** Full-Stack Development, AI-Powered Applications, Automation, and Innovative Software Projects.
+- 💬 **Ask Me About:** Web Development, Software Testing, Technology Research, AI Integration, and Technical Problem-Solving.
 - ⚡ **Fun Fact:** I enjoy discovering better ways to build, test, secure, and optimize software applications.
 
 ---
@@ -110,17 +112,23 @@ Building smarter software solutions through technology research, quality assuran
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sowsheel05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Sowsheel05 GitHub Stats" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Sowsheel05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" height="180"/>
 
-<img src="https://streak-stats.demolab.com/?user=Sowsheel05&theme=tokyonight&hide_border=true" alt="Sowsheel05 GitHub Streak" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sowsheel05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" height="180"/>
 
-<br/>
+</div>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sowsheel05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+---
+
+## 📈 GitHub Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sowsheel05&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20GitHub%20Contribution%20History" alt="GitHub Contribution Activity" width="100%"/>
 
 </div>
 
@@ -135,6 +143,8 @@ Building smarter software solutions through technology research, quality assuran
 🌐 **Portfolio:** [sowsheel.clientura.in](https://sowsheel.clientura.in)
 
 📧 **Email:** [psowsheel@gmail.com](mailto:psowsheel@gmail.com)
+
+💻 **GitHub:** [github.com/Sowsheel05](https://github.com/Sowsheel05)
 
 </div>
 
