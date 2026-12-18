@@ -3,9 +3,9 @@
 
 # Hi there, I'm Sowsheel Patnana 👋
 
-### 🚀 Software Developer | Computer Research Analyst | Technology Enthusiast
+### 🚀 Innovation Manager | Software Developer | Technology Enthusiast
 
-Building smarter software solutions through technology research, quality assurance, and AI-driven innovation.
+Driving innovation through software engineering, technology research, AI integration, quality assurance, and enterprise solutions.
 
 <p>
   <a href="https://www.linkedin.com/in/sowsheel/">
@@ -28,16 +28,17 @@ Building smarter software solutions through technology research, quality assuran
 
 ## 💫 About Me
 
-- 💼 **Currently Working As:** Innovation Manager.
-- 🔭 **Working On:** Custom Web Applications, ERP Solutions, HRMS, CRM Systems, and Enterprise Software.
-- 🧪 **Software Testing:** Functional Testing, Application Validation, Security Testing, and Quality Assurance.
-- 🤖 **AI & Innovation:** Exploring AI integration, intelligent workflows, and AI-powered business solutions.
-- 🔍 **Technology Research:** Evaluating emerging technologies, frameworks, and tools to improve development efficiency.
-- 🔐 **Cybersecurity:** Exploring application security, vulnerability identification, and security best practices.
-- 🎬 **Creative Skills:** Video Editing, Visual Content Creation, and Digital Branding.
-- 👯 **Looking to Collaborate On:** Full-Stack Development, AI-Powered Applications, Automation, and Innovative Software Projects.
+- 💼 **Current Role:** Innovation Manager.
+- 🔭 **Currently Working On:** Custom Web Applications, ERP Solutions, HRMS, CRM Systems, and Enterprise Software.
+- 🧪 **Quality Assurance:** Functional Testing, Application Validation, Security Testing, and Software Quality Assurance.
+- 🤖 **AI & Innovation:** AI Integration, Intelligent Workflows, AI-Powered Business Solutions, and Automation.
+- 🔍 **Technology Research:** Exploring emerging technologies, frameworks, infrastructure, and development tools.
+- 🔐 **Cybersecurity:** Application Security, Vulnerability Identification, Security Monitoring, and Best Practices.
+- 🛠️ **Software Engineering:** Full-Stack Development, API Integration, Database Design, and Enterprise Application Development.
+- 🎬 **Creative Skills:** Professional Video Editing, Visual Content Creation, and Digital Branding.
+- 👯 **Collaboration Interests:** Full-Stack Development, AI-Powered Applications, Automation, and Innovative Software Projects.
 - 💬 **Ask Me About:** Web Development, Software Testing, Technology Research, AI Integration, and Technical Problem-Solving.
-- ⚡ **Fun Fact:** I enjoy discovering better ways to build, test, secure, and optimize software applications.
+- ⚡ **Fun Fact:** I enjoy discovering smarter ways to build, test, secure, and optimize software applications.
 
 ---
 
@@ -85,7 +86,7 @@ Building smarter software solutions through technology research, quality assuran
 ### 🤖 AI & Emerging Technologies
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Python](https://img.shields.io/badge/Python_AI-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python AI](https://img.shields.io/badge/Python_AI-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### ☁️ Cloud, Deployment & Infrastructure
@@ -116,34 +117,12 @@ Building smarter software solutions through technology research, quality assuran
 
 <div align="center">
 
-<img
-  src="https://github-readme-stats.vercel.app/api?username=Sowsheel05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
-  alt="Sowsheel Patnana GitHub Statistics"
-  height="180"
-/>
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sowsheel05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-  alt="Most Used Languages"
-  height="180"
-/>
-
-</div>
-
----
-
-## 📈 GitHub Contribution Activity
-
-<div align="center">
+<a href="https://github.com/Sowsheel05">
+  <img src="https://github-stats-extended.vercel.app/api?username=Sowsheel05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" alt="GitHub Statistics"/>
+</a>
 
 <a href="https://github.com/Sowsheel05">
-
-<img
-  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sowsheel05&theme=tokyo-night&hide_border=true&area=true&days=90&custom_title=My%20GitHub%20Contribution%20History"
-  alt="Sowsheel Patnana GitHub Contribution Activity"
-  width="100%"
-/>
-
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sowsheel05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Most Used Languages"/>
 </a>
 
 </div>
@@ -154,10 +133,23 @@ Building smarter software solutions through technology research, quality assuran
 
 <div align="center">
 
-<img
-  src="https://github-profile-trophy.vercel.app/?username=Sowsheel05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1"
-  alt="GitHub Profile Trophies"
-/>
+<img src="https://github-profile-trophy.vercel.app/?username=Sowsheel05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" width="100%" alt="GitHub Achievements"/>
+
+</div>
+
+---
+
+## 📈 GitHub Contribution Activity
+
+<div align="center">
+
+<a href="https://github.com/Sowsheel05">
+  <img src="https://ghchart.rshah.org/58A6FF/Sowsheel05" alt="Sowsheel's GitHub Contribution Calendar" width="100%"/>
+</a>
+
+<p>
+  <i>Daily contribution activity fetched from my GitHub profile.</i>
+</p>
 
 </div>
 
@@ -167,13 +159,21 @@ Building smarter software solutions through technology research, quality assuran
 
 <div align="center">
 
-📌 **LinkedIn:** [linkedin.com/in/sowsheel](https://www.linkedin.com/in/sowsheel/)
+<a href="https://www.linkedin.com/in/sowsheel/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-🌐 **Portfolio:** [sowsheel.clientura.in](https://sowsheel.clientura.in)
+<a href="https://sowsheel.clientura.in">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
+</a>
 
-📧 **Email:** [psowsheel@gmail.com](mailto:psowsheel@gmail.com)
+<a href="mailto:psowsheel@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-💻 **GitHub:** [github.com/Sowsheel05](https://github.com/Sowsheel05)
+<a href="https://github.com/Sowsheel05">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 </div>
 
@@ -181,7 +181,7 @@ Building smarter software solutions through technology research, quality assuran
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Sowsheel05&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+<img src="https://komarev.com/ghpvc/?username=Sowsheel05&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 ### ⭐ Thanks for visiting my profile!
 
