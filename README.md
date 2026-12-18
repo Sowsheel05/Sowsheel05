@@ -33,10 +33,10 @@ Driving innovation through software engineering, technology research, AI integra
 - 🧪 **Quality Assurance:** Functional Testing, Application Validation, Security Testing, and Software Quality Assurance.
 - 🤖 **AI & Innovation:** AI Integration, Intelligent Workflows, AI-Powered Business Solutions, and Automation.
 - 🔍 **Technology Research:** Exploring emerging technologies, frameworks, infrastructure, and development tools.
-- 🔐 **Cybersecurity:** Application Security, Vulnerability Identification, Security Monitoring, and Best Practices.
+- 🔐 **Cybersecurity:** Application Security, Vulnerability Identification, Security Monitoring, and Security Best Practices.
 - 🛠️ **Software Engineering:** Full-Stack Development, API Integration, Database Design, and Enterprise Application Development.
 - 🎬 **Creative Skills:** Professional Video Editing, Visual Content Creation, and Digital Branding.
-- 👯 **Collaboration Interests:** Full-Stack Development, AI-Powered Applications, Automation, and Innovative Software Projects.
+- 👯 **Looking to Collaborate On:** Full-Stack Development, AI-Powered Applications, Automation, and Innovative Software Projects.
 - 💬 **Ask Me About:** Web Development, Software Testing, Technology Research, AI Integration, and Technical Problem-Solving.
 - ⚡ **Fun Fact:** I enjoy discovering smarter ways to build, test, secure, and optimize software applications.
 
@@ -133,23 +133,11 @@ Driving innovation through software engineering, technology research, AI integra
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sowsheel05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" width="100%" alt="GitHub Achievements"/>
-
-</div>
-
----
-
-## 📈 GitHub Contribution Activity
-
-<div align="center">
-
-<a href="https://github.com/Sowsheel05">
-  <img src="https://ghchart.rshah.org/58A6FF/Sowsheel05" alt="Sowsheel's GitHub Contribution Calendar" width="100%"/>
-</a>
-
-<p>
-  <i>Daily contribution activity fetched from my GitHub profile.</i>
-</p>
+<img
+  src="https://github-profile-trophy.vercel.app/?username=Sowsheel05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4"
+  width="100%"
+  alt="GitHub Achievements"
+/>
 
 </div>
 
