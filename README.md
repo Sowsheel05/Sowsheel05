@@ -3,7 +3,7 @@
 
 # Hi there, I'm Sowsheel Patnana 👋
 
-### 🚀 Software Developer | Innovation Manager | Technology Enthusiast
+### 🚀 Software Developer | Computer Research Analyst | Technology Enthusiast
 
 Building smarter software solutions through technology research, quality assurance, and AI-driven innovation.
 
@@ -35,7 +35,7 @@ Building smarter software solutions through technology research, quality assuran
 - 🔍 **Technology Research:** Evaluating emerging technologies, frameworks, and tools to improve development efficiency.
 - 🔐 **Cybersecurity:** Exploring application security, vulnerability identification, and security best practices.
 - 🎬 **Creative Skills:** Video Editing, Visual Content Creation, and Digital Branding.
-- 👯 **Collaboration Interests:** Full-Stack Development, AI-Powered Applications, Automation, and Innovative Software Projects.
+- 👯 **Looking to Collaborate On:** Full-Stack Development, AI-Powered Applications, Automation, and Innovative Software Projects.
 - 💬 **Ask Me About:** Web Development, Software Testing, Technology Research, AI Integration, and Technical Problem-Solving.
 - ⚡ **Fun Fact:** I enjoy discovering better ways to build, test, secure, and optimize software applications.
 
@@ -116,9 +116,17 @@ Building smarter software solutions through technology research, quality assuran
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sowsheel05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" height="180"/>
+<img
+  src="https://github-readme-stats.vercel.app/api?username=Sowsheel05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
+  alt="Sowsheel Patnana GitHub Statistics"
+  height="180"
+/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sowsheel05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" height="180"/>
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sowsheel05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+  alt="Most Used Languages"
+  height="180"
+/>
 
 </div>
 
@@ -128,7 +136,28 @@ Building smarter software solutions through technology research, quality assuran
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sowsheel05&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20GitHub%20Contribution%20History" alt="GitHub Contribution Activity" width="100%"/>
+<a href="https://github.com/Sowsheel05">
+
+<img
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sowsheel05&theme=tokyo-night&hide_border=true&area=true&days=90&custom_title=My%20GitHub%20Contribution%20History"
+  alt="Sowsheel Patnana GitHub Contribution Activity"
+  width="100%"
+/>
+
+</a>
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img
+  src="https://github-profile-trophy.vercel.app/?username=Sowsheel05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1"
+  alt="GitHub Profile Trophies"
+/>
 
 </div>
 
